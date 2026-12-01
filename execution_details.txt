@@ -1,0 +1,14 @@
+CUDA Batch Image Processing Project
+GPU: NVIDIA Tesla T4
+CUDA Toolkit: 13.0
+Dataset: STL-10
+Images processed: 200
+Operations:
+1. RGB to Grayscale conversion
+2. Sobel Edge Detection
+
+CPU and GPU timing results:
+See results/performance.csv
+
+Execution proof:
+The program processed the complete image batch in one execution.
